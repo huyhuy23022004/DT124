@@ -1,0 +1,31 @@
+From: newsletter@northwind-grid.test
+To: employee6@northwind-grid.test
+Subject: Market briefing and weekly highlights [ref NA3EC6E]
+Date: Tue, 04 Mar 2002 16:41:00 -0500
+Message-ID: <benign-206-f7e9085b-2401-47d2-ba04-ab45e78c92c8@northwind-grid.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 15 Mar 2002 09:40:00 -0500
+Return-Path: <newsletter@northwind-grid.test>
+Reply-To: newsletter@northwind-grid.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=northwind-grid.test; dkim=pass header.d=northwind-grid.test; dmarc=pass header.from=northwind-grid.test
+Received-SPF: pass (mx.example.com: domain of newsletter@northwind-grid.test designates 192.0.2.16 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=northwind-grid.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="bnd-b-206-760edc0f"
+
+--bnd-b-206-760edc0f
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+Here is your market briefing.
+Read more:
+https://www.northwind-grid.test/markets
+https://www.northwind-grid.test/energy
+https://careers.northwind-grid.test/openings
+
+Reference: NA3EC6E
+--bnd-b-206-760edc0f
+Content-Type: text/html; charset="UTF-8"
+
+<html><body><p>Hello,<br/><br/>Here is your market briefing.<br/>Read more:<br/>https://www.northwind-grid.test/markets<br/>https://www.northwind-grid.test/energy<br/>https://careers.northwind-grid.test/openings<br/><br/>Reference: NA3EC6E</p><p><a href="https://www.northwind-grid.test/portal">Open portal</a></p></body></html>
+--bnd-b-206-760edc0f--

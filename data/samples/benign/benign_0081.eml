@@ -1,0 +1,21 @@
+From: finance@northwind-grid.test
+To: employee1@northwind-grid.test
+Subject: Meeting notes for the west power desk [ref S8D8101]
+Date: Tue, 20 Mar 2002 21:44:00 -0500
+Message-ID: <benign-81-89d967f8-b1ac-4af3-a4ee-53feda1399a7@northwind-grid.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 23 Mar 2002 23:45:00 -0500
+Return-Path: <finance@northwind-grid.test>
+Reply-To: finance@northwind-grid.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=northwind-grid.test; dkim=pass header.d=northwind-grid.test; dmarc=pass header.from=northwind-grid.test
+Received-SPF: pass (mx.example.com: domain of finance@northwind-grid.test designates 192.0.2.41 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=northwind-grid.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: B8D8101
+
+Thanks,
+Colleague

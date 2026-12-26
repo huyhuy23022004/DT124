@@ -1,0 +1,10 @@
+target
+.git
+.idea
+.vscode
+data
+artifacts
+Slide
+assets
+tools
+*.log

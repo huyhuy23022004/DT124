@@ -1,0 +1,22 @@
+From: audit@umbrella-fin.test
+To: employee16@umbrella-fin.test
+Subject: Updated holiday calendar [ref S779B10]
+Date: Tue, 04 Mar 2002 18:18:00 -0500
+Message-ID: <benign-16-374c6953-963a-49cd-b604-b9a9ca6bf87e@umbrella-fin.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 17 Mar 2002 23:53:00 -0500
+Received: from relay1 (relay1.example.net [192.0.2.101]) by mx1.example.com; Tue, 05 Mar 2002 19:24:00 -0500
+Return-Path: <audit@umbrella-fin.test>
+Reply-To: audit@umbrella-fin.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=umbrella-fin.test; dkim=pass header.d=umbrella-fin.test; dmarc=pass header.from=umbrella-fin.test
+Received-SPF: pass (mx.example.com: domain of audit@umbrella-fin.test designates 192.0.2.26 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=umbrella-fin.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: B779B10
+
+Thanks,
+Colleague

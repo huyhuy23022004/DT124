@@ -1,0 +1,27 @@
+type,source_anonymized,subject_anonymized,indicators
+FP,anon-source-85470e15543aa16f,subject-8c8d5ea64b49ba2d len=82,spf_risk=1.0000; dkim_risk=1.0000; dmarc_risk=1.0000; url_count=1.0000; nlp_urgency_score=0.3333; kw_phishing_count=2.0000
+FP,anon-source-3be687caf524f27a,subject-df68fb9651b728f1 len=20,spf_risk=1.0000; dkim_risk=1.0000; dmarc_risk=1.0000; url_count=1.0000
+FP,anon-source-558a56ae59beabcd,subject-5ecfa24311c163a7 len=43,spf_risk=1.0000; dkim_risk=1.0000; dmarc_risk=1.0000; url_count=1.0000; kw_phishing_count=2.0000
+FP,anon-source-dc3910043f36ffcb,subject-c00b797775446c3b len=30,spf_risk=1.0000; dkim_risk=1.0000; dmarc_risk=1.0000; url_count=1.0000
+FP,anon-source-429633367b785450,subject-eb4a107898d4dd83 len=8,spf_risk=1.0000; dkim_risk=1.0000; dmarc_risk=1.0000; url_count=17.0000; gsb_subdomain_blindspot_risk=1.0000; kw_phishing_count=1.0000
+FP,anon-source-3d1c0ff96bbe80b1,subject-62e30b46115af729 len=14,spf_risk=1.0000; dkim_risk=1.0000; dmarc_risk=1.0000; url_count=1.0000
+FN,anon-source-eca01b88471444ca,subject-780b2d2d9ec5257a len=11,yara_total_hits=1.0000
+FN,anon-source-5cf669be5a8f7764,subject-c6d907a64990cb9b len=56,nlp_urgency_score=0.3333; yara_total_hits=2.0000; kw_phishing_count=2.0000
+FN,anon-source-857aa136ca36d617,subject-826251ae9da544f3 len=42,
+FN,anon-source-84503b52be96887b,subject-f19380cfb18eba8b len=56,kw_phishing_count=1.0000
+FN,anon-source-c9cc7898bcfb3674,subject-543a94d607ec444c len=12,yara_total_hits=1.0000
+FN,anon-source-e5380f93561bf8c7,subject-04e0dd6d776676ba len=18,spf_risk=2.0000; dmarc_risk=2.0000; yara_total_hits=1.0000
+FN,anon-source-91f707be79bf3d20,subject-43c6bed12f9ec576 len=56,kw_phishing_count=4.0000
+FN,anon-source-1eeba44445ea6ced,subject-9f013976897188ec len=28,yara_total_hits=1.0000
+FN,anon-source-fc83c1d2e416553e,subject-0bea3b61aebe6adb len=53,yara_total_hits=1.0000
+FN,anon-source-d2737863151532e0,subject-e38108d18ac205b7 len=23,yara_total_hits=2.0000
+FN,anon-source-8699269607cdbe3c,subject-3d61943fb305904e len=51,yara_total_hits=1.0000; kw_phishing_count=2.0000
+FN,anon-source-13590696a63c5587,,yara_total_hits=1.0000
+FN,anon-source-dbd44d257273059f,subject-33af57cac66ab683 len=30,yara_total_hits=1.0000
+FN,anon-source-6180c7e7218b7b81,subject-4ebedc8cc1c57c81 len=36,yara_total_hits=1.0000
+FN,anon-source-cb1038c46394b0f9,subject-5faf473f8f0b723c len=32,yara_total_hits=1.0000
+FN,anon-source-a0136870d70adf17,subject-569f9dbd18137f32 len=56,kw_phishing_count=3.0000
+FN,anon-source-c4a89e3bf9c7d771,subject-e0ccbd7e6a582c15 len=66,spf_risk=1.0000; dkim_risk=2.0000; dmarc_risk=1.0000; yara_total_hits=2.0000
+FN,anon-source-b9f6d729400355a0,subject-005612597d9e56c2 len=41,spf_risk=1.0000; dkim_risk=1.0000; dmarc_risk=2.0000; from_return_path_mismatch=1.0000; nlp_threat_score=1.0000; yara_total_hits=3.0000; kw_phishing_count=2.0000
+FN,anon-source-711a49169d87155d,subject-005612597d9e56c2 len=41,spf_risk=1.0000; dkim_risk=1.0000; dmarc_risk=2.0000; from_return_path_mismatch=1.0000; nlp_threat_score=1.0000; yara_total_hits=3.0000; kw_phishing_count=2.0000
+FN,anon-source-128c36895533deea,subject-005612597d9e56c2 len=41,spf_risk=1.0000; dkim_risk=1.0000; dmarc_risk=2.0000; from_return_path_mismatch=1.0000; nlp_threat_score=1.0000; yara_total_hits=3.0000; kw_phishing_count=2.0000

@@ -1,0 +1,21 @@
+{
+  "generatedAt" : "2026-12-06T16:37:17.950019400Z",
+  "algorithm" : "SHA-256",
+  "mode" : "synthetic",
+  "emailsAfterDedup" : 500,
+  "caps" : {
+    "maxBenign" : 2000,
+    "maxPhishing" : 2000,
+    "full" : false
+  },
+  "labelNoise" : false,
+  "note" : "Synthetic corpus uses fictional .test domains only; no real personal data.",
+  "datasets" : [ {
+    "name" : "synthetic-v2",
+    "version" : "seed=20260202",
+    "license" : "synthetic (generated)",
+    "present" : true,
+    "fileCount" : 505,
+    "bytes" : 937948
+  } ]
+}

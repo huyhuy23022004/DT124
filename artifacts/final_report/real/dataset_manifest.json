@@ -1,0 +1,28 @@
+{
+  "generatedAt" : "2026-12-06T16:51:00.188118900Z",
+  "algorithm" : "SHA-256",
+  "mode" : "real",
+  "emailsAfterDedup" : 3895,
+  "caps" : {
+    "maxBenign" : 2000,
+    "maxPhishing" : 2000,
+    "full" : false
+  },
+  "labelNoise" : "All Phishing Pot messages are treated as phishing; label noise acknowledged.",
+  "eraCaveat" : "Enron (1999-2002) vs modern Phishing Pot is source/era-separated; see Era-Agnostic ablation and paper_mapping_table.md.",
+  "datasets" : [ {
+    "name" : "enron-email-dataset",
+    "version" : "enron_mail_20150507",
+    "license" : "CMU Enron research use",
+    "present" : true,
+    "sha256" : "b3da1b3fe0369ec3140bb4fbce94702c33b7da810ec15d718b3fadf5cd748ca7",
+    "bytes" : 443254787
+  }, {
+    "name" : "phishing-pot",
+    "version" : "phishing_pot",
+    "license" : "CC BY-NC 4.0",
+    "present" : true,
+    "sha256" : "5361ca380f5f3d504aeb5e4ca9c4ff658808b774a459a8a2478c4866d33de786",
+    "bytes" : 1058635318
+  } ]
+}

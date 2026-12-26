@@ -1,0 +1,23 @@
+From: billing@piedpiper-ops.test
+To: employee29@piedpiper-ops.test
+Subject: Draft contract for review [ref S48C90D]
+Date: Tue, 25 Mar 2002 04:40:00 -0500
+Message-ID: <benign-29-1dfd50c1-f795-4ac0-aef2-c3c27129e5d7@piedpiper-ops.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 04 Mar 2002 06:30:00 -0500
+Received: from relay1 (relay1.example.net [192.0.2.101]) by mx1.example.com; Tue, 03 Mar 2002 11:57:00 -0500
+Received: from relay2 (relay2.example.net [192.0.2.102]) by mx2.example.com; Tue, 26 Mar 2002 10:27:00 -0500
+Return-Path: <billing@piedpiper-ops.test>
+Reply-To: billing@piedpiper-ops.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=piedpiper-ops.test; dkim=pass header.d=piedpiper-ops.test; dmarc=pass header.from=piedpiper-ops.test
+Received-SPF: pass (mx.example.com: domain of billing@piedpiper-ops.test designates 192.0.2.39 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=piedpiper-ops.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: B48C90D
+
+Thanks,
+Colleague

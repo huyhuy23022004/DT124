@@ -1,0 +1,22 @@
+From: admin@hooli-infra.test
+To: employee28@hooli-infra.test
+Subject: Draft contract for review [ref SBD5DFC]
+Date: Tue, 28 Mar 2002 02:10:00 -0500
+Message-ID: <benign-188-3f204941-4884-4612-bd82-4d5b33ae5238@hooli-infra.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 21 Mar 2002 19:59:00 -0500
+Received: from relay1 (relay1.example.net [192.0.2.101]) by mx1.example.com; Tue, 08 Mar 2002 07:45:00 -0500
+Return-Path: <admin@hooli-infra.test>
+Reply-To: admin@hooli-infra.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=hooli-infra.test; dkim=pass header.d=hooli-infra.test; dmarc=pass header.from=hooli-infra.test
+Received-SPF: pass (mx.example.com: domain of admin@hooli-infra.test designates 192.0.2.48 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=hooli-infra.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: BBD5DFC
+
+Thanks,
+Colleague

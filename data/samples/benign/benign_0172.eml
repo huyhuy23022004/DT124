@@ -1,0 +1,21 @@
+From: hr@globex-power.test
+To: employee12@globex-power.test
+Subject: Quarterly compliance reminder [ref S45C2EC]
+Date: Tue, 18 Mar 2002 09:50:00 -0500
+Message-ID: <benign-172-67c4ec15-f07c-41e9-b454-04a3a0e48d44@globex-power.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 21 Mar 2002 05:55:00 -0500
+Return-Path: <hr@globex-power.test>
+Reply-To: hr@globex-power.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=globex-power.test; dkim=pass header.d=globex-power.test; dmarc=pass header.from=globex-power.test
+Received-SPF: pass (mx.example.com: domain of hr@globex-power.test designates 192.0.2.32 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=globex-power.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: B45C2EC
+
+Thanks,
+Colleague

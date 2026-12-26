@@ -1,0 +1,11 @@
+type,source_anonymized,subject_anonymized,indicators
+FN,anon-source-bbf1e3a0f9728b8f,subject-96af191d6eafbfcc len=54,nlp_urgency_score=0.3333; nlp_threat_score=0.6667; nlp_credential_request_score=0.6667
+FN,anon-source-60f4374a8058f7e0,subject-96af191d6eafbfcc len=54,nlp_urgency_score=0.3333; nlp_threat_score=0.6667; nlp_credential_request_score=0.6667
+FN,anon-source-c83fec88e9338a20,subject-96af191d6eafbfcc len=54,nlp_urgency_score=0.3333; nlp_threat_score=0.6667; nlp_credential_request_score=0.6667
+FN,anon-source-7359c0f6a9298f0d,subject-96af191d6eafbfcc len=54,nlp_urgency_score=0.3333; nlp_threat_score=0.6667; nlp_credential_request_score=0.6667
+FN,anon-source-3a4d4b2851222d78,subject-96af191d6eafbfcc len=54,nlp_urgency_score=0.3333; nlp_threat_score=0.6667; nlp_credential_request_score=0.6667
+FN,anon-source-e94737d59f552368,subject-96af191d6eafbfcc len=54,nlp_urgency_score=0.3333; nlp_threat_score=0.6667; nlp_credential_request_score=0.6667
+FN,anon-source-d4f809749ed6de95,subject-96af191d6eafbfcc len=54,nlp_urgency_score=0.3333; nlp_threat_score=0.6667; nlp_credential_request_score=0.6667
+FN,anon-source-b1cfb31655cb253f,subject-96af191d6eafbfcc len=54,nlp_urgency_score=0.3333; nlp_threat_score=0.6667; nlp_credential_request_score=0.6667
+FN,anon-source-ba8b6a923235d022,subject-96af191d6eafbfcc len=54,nlp_urgency_score=0.3333; nlp_threat_score=0.6667; nlp_credential_request_score=0.6667
+FN,anon-source-e4f02da44413b47d,subject-96af191d6eafbfcc len=54,nlp_urgency_score=0.3333; nlp_threat_score=0.6667; nlp_credential_request_score=0.6667

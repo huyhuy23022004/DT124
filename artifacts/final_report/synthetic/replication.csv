@@ -1,0 +1,11 @@
+metric,value
+emails_analysed,250
+unique_domains,51
+domains_with_https,51
+valid_tls_percent_proxy,100.0
+free_hosting_percent,23.5294
+brand_hyphen_percent,39.2157
+ip_url_percent,0.0
+subdomain_phishing_percent,52.0
+avg_subdomain_depth,0.84
+max_subdomain_depth,3

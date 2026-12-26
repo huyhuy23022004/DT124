@@ -1,0 +1,21 @@
+From: audit@umbrella-fin.test
+To: employee36@umbrella-fin.test
+Subject: Updated holiday calendar [ref S232434]
+Date: Tue, 24 Mar 2002 10:20:00 -0500
+Message-ID: <benign-116-064d8318-7cce-49e4-b8e5-0c331991e73e@umbrella-fin.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 18 Mar 2002 10:58:00 -0500
+Return-Path: <audit@umbrella-fin.test>
+Reply-To: audit@umbrella-fin.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=umbrella-fin.test; dkim=pass header.d=umbrella-fin.test; dmarc=pass header.from=umbrella-fin.test
+Received-SPF: pass (mx.example.com: domain of audit@umbrella-fin.test designates 192.0.2.26 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=umbrella-fin.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: B232434
+
+Thanks,
+Colleague

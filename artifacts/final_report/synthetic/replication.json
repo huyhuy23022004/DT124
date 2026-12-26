@@ -1,0 +1,30 @@
+{
+  "emailsAnalysed" : 250,
+  "uniqueDomains" : 51,
+  "validTlsPercentProxy" : 100.0,
+  "freeHostingPercent" : 23.529411764705884,
+  "brandHyphenPercent" : 39.21568627450981,
+  "ipUrlPercent" : 0.0,
+  "subdomainPhishingPercent" : 52.0,
+  "avgSubdomainDepth" : 0.84,
+  "maxSubdomainDepth" : 3,
+  "tldCounts" : {
+    "top" : 4,
+    "com" : 27,
+    "app" : 4,
+    "shop" : 1,
+    "dev" : 6,
+    "icu" : 1,
+    "xyz" : 3,
+    "click" : 1,
+    "vip" : 1,
+    "online" : 1,
+    "org" : 1,
+    "net" : 1
+  },
+  "sectorCounts" : {
+    "financial" : 13,
+    "tech" : 14,
+    "delivery" : 7
+  }
+}

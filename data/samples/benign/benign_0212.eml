@@ -1,0 +1,22 @@
+From: hr@globex-power.test
+To: employee12@globex-power.test
+Subject: Quarterly compliance reminder [ref SF0C694]
+Date: Tue, 19 Mar 2002 00:17:00 -0500
+Message-ID: <benign-212-d5f7e321-bc74-4876-8e49-ae5b92b92b2e@globex-power.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 28 Mar 2002 01:26:00 -0500
+Received: from relay1 (relay1.example.net [192.0.2.101]) by mx1.example.com; Tue, 01 Mar 2002 01:03:00 -0500
+Return-Path: <hr@globex-power.test>
+Reply-To: hr@globex-power.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=globex-power.test; dkim=pass header.d=globex-power.test; dmarc=pass header.from=globex-power.test
+Received-SPF: pass (mx.example.com: domain of hr@globex-power.test designates 192.0.2.22 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=globex-power.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: BF0C694
+
+Thanks,
+Colleague

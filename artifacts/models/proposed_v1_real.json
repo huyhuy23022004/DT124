@@ -1,0 +1,10 @@
+{
+  "name" : "Proposed v1 (RF + Rule)",
+  "source" : "real",
+  "schemaVersion" : "expanded-v1",
+  "features" : [ "kw_phishing_count", "url_count", "subject_len", "received_hops", "from_return_path_mismatch", "from_reply_to_mismatch", "spf_missing", "spf_fail", "dkim_missing", "dkim_fail", "dmarc_missing", "dmarc_fail", "reply_to_free_mail", "url_ip_count", "url_free_hosting_abuse", "url_suspicious_tld", "url_brand_hyphen", "url_max_subdomains", "domain_entropy_max", "html_anchor_mismatch", "att_count", "att_dangerous_ext", "att_double_ext", "att_magic_mismatch", "att_max_entropy", "yara_eval_obfuscation", "yara_base64_blob", "yara_hidden_login_form", "yara_onload_js", "yara_total_hits" ],
+  "featureCount" : 30,
+  "alpha" : 0.35,
+  "seed" : 42,
+  "trainedAt" : "2026-12-06T16:50:50.258098800Z"
+}

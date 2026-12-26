@@ -1,0 +1,21 @@
+From: admin@hooli-infra.test
+To: employee28@hooli-infra.test
+Subject: Draft contract for review [ref S6861A4]
+Date: Tue, 04 Mar 2002 04:11:00 -0500
+Message-ID: <benign-228-0de0ba37-638d-4c11-846c-4ecb0b0c88d1@hooli-infra.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 26 Mar 2002 23:59:00 -0500
+Return-Path: <admin@hooli-infra.test>
+Reply-To: admin@hooli-infra.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=hooli-infra.test; dkim=pass header.d=hooli-infra.test; dmarc=pass header.from=hooli-infra.test
+Received-SPF: pass (mx.example.com: domain of admin@hooli-infra.test designates 192.0.2.38 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=hooli-infra.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: B6861A4
+
+Thanks,
+Colleague

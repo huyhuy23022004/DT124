@@ -1,0 +1,7 @@
+comparison,test,statistic,df,p_value,significant,n,note
+Baseline (NaiveBayes) vs Paper URL-Only (RandomForest),paired_t_test,-5.6267,14.0,1.0E-4,true,15,mean_diff=-0.123522
+Baseline (NaiveBayes) vs Paper URL-Only (RandomForest),mcnemar,23.04,1.0,0.0,true,150,b=0 c=25
+Baseline (NaiveBayes) vs Proposed v2 (Tuned Hybrid RF + Rule + Typosquatting + NLP),paired_t_test,-32.3666,14.0,0.0,true,15,mean_diff=-0.356148
+Baseline (NaiveBayes) vs Proposed v2 (Tuned Hybrid RF + Rule + Typosquatting + NLP),mcnemar,43.0222,1.0,0.0,true,150,b=0 c=45
+Paper URL-Only (RandomForest) vs Proposed v2 (Tuned Hybrid RF + Rule + Typosquatting + NLP),paired_t_test,-14.6901,14.0,0.0,true,15,mean_diff=-0.232625
+Paper URL-Only (RandomForest) vs Proposed v2 (Tuned Hybrid RF + Rule + Typosquatting + NLP),mcnemar,9.025,1.0,0.0027,true,150,b=10 c=30

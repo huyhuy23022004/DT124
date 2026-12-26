@@ -1,0 +1,8 @@
+section,label,benign,phishing
+split,train,150,131
+split,validation,25,44
+split,test,75,75
+indicator,url_present,60.0,60.0
+indicator,spf_risk_positive,0.0,52.0
+indicator,nlp_urgency_positive,6.4,20.0
+indicator,nlp_credential_positive,40.0,42.8

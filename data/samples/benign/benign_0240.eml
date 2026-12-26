@@ -1,0 +1,23 @@
+From: ops@acme-energy.test
+To: employee0@acme-energy.test
+Subject: Meeting notes for the west power desk [ref S0215F0]
+Date: Tue, 27 Mar 2002 11:08:00 -0500
+Message-ID: <benign-240-91ea9559-aa90-4e71-b025-6411ce6aea66@acme-energy.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 03 Mar 2002 10:18:00 -0500
+Received: from relay1 (relay1.example.net [192.0.2.101]) by mx1.example.com; Tue, 20 Mar 2002 00:39:00 -0500
+Received: from relay2 (relay2.example.net [192.0.2.102]) by mx2.example.com; Tue, 25 Mar 2002 00:06:00 -0500
+Return-Path: <ops@acme-energy.test>
+Reply-To: ops@acme-energy.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=acme-energy.test; dkim=pass header.d=acme-energy.test; dmarc=pass header.from=acme-energy.test
+Received-SPF: pass (mx.example.com: domain of ops@acme-energy.test designates 192.0.2.50 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=acme-energy.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: B0215F0
+
+Thanks,
+Colleague

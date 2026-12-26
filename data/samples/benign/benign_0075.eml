@@ -1,0 +1,40 @@
+From: service@contoso-util.test
+To: employee35@contoso-util.test
+Subject: Your subscription is about to expire - update payment [ref M40A6DB]
+Date: Tue, 08 Mar 2002 10:07:00 -0500
+Message-ID: <benign-75-407e7989-91e6-48d4-b60a-268857574227@contoso-util.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 23 Mar 2002 20:19:00 -0500
+Received: from relay1 (relay1.example.net [192.0.2.101]) by mx1.example.com; Tue, 23 Mar 2002 04:19:00 -0500
+Return-Path: <service@contoso-util.test>
+Reply-To: service@contoso-util.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=contoso-util.test; dkim=pass header.d=contoso-util.test; dmarc=pass header.from=contoso-util.test
+Received-SPF: pass (mx.example.com: domain of service@contoso-util.test designates 192.0.2.35 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=contoso-util.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="bnd-b-75-79f981e3"
+
+--bnd-b-75-79f981e3
+Content-Type: text/plain; charset="UTF-8"
+
+Dear customer,
+
+Please verify your account and confirm your billing information to update the payment method. Click here to sign in and reset your password if needed. This is a secure notice about your account and payment details.
+Reference: M40A6DB
+--bnd-b-75-79f981e3
+Content-Type: text/html; charset="UTF-8"
+
+<html><body><p>Dear customer,<br/><br/>Please verify your account and confirm your billing information to update the payment method. Click here to sign in and reset your password if needed. This is a secure notice about your account and payment details.<br/>Reference: M40A6DB</p><p><a href="https://www.contoso-util.test/portal">Open portal</a></p></body></html>
+--bnd-b-75-79f981e3
+Content-Type: application/pdf; name="statement.pdf"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="statement.pdf"
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZz4+ZW5kb2JqCkuv9y+9EwQBjyMyBSyzbTwR
+5AeslRNq7NjPr8OQR6hNShCJu/73Hy5LffgeHr7duAVgD6vdM1FCJxRjzU0i+QOsDy2OjacWeGTM
+BdsSbhZsb/50qHLiXrTDuhUsImyBvM26Xl3F5EZGw9vab7IzetMh8UMdVsZQixZ/ETz95NmUZ4Hn
+JkEITTNRhc1FNIv2TKBvRTnMfvFM788m1rItg7+Ik416+hxjd/TOXgeVYDBlh8ibJoUGRuO5JTle
+FgxKnwvSP9w4sAbvrrCvzT4vtdS5ZCmX8wlloCRyRzjUquLMHO5Zo9LRkzdkOqz8pY+qtM8YUSEl
+sV6YqwNXJXlrPJ04HXjpULsrYsleY0Rie21zVGNy3btVztCBZdcPL9kkojn9Tf5WvYLM6A4HTzT4
+v/09CsLRdKuC0V/U37SyGpGa6AgK6evFB4HgFB6WhYDmoy+U5aTL270J
+
+--bnd-b-75-79f981e3--

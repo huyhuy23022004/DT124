@@ -1,0 +1,22 @@
+From: support@soylent-log.test
+To: employee37@soylent-log.test
+Subject: Updated holiday calendar [ref SAF9A3D]
+Date: Tue, 02 Mar 2002 11:54:00 -0500
+Message-ID: <benign-77-783efdea-eab3-435d-8776-d0b9aa8c8f1c@soylent-log.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 08 Mar 2002 13:38:00 -0500
+Received: from relay1 (relay1.example.net [192.0.2.101]) by mx1.example.com; Tue, 24 Mar 2002 11:50:00 -0500
+Return-Path: <support@soylent-log.test>
+Reply-To: support@soylent-log.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=soylent-log.test; dkim=pass header.d=soylent-log.test; dmarc=pass header.from=soylent-log.test
+Received-SPF: pass (mx.example.com: domain of support@soylent-log.test designates 192.0.2.37 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=soylent-log.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: BAF9A3D
+
+Thanks,
+Colleague

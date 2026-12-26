@@ -1,0 +1,22 @@
+From: legal@contoso-util.test
+To: employee33@contoso-util.test
+Subject: Quarterly compliance reminder [ref S7DC219]
+Date: Tue, 24 Mar 2002 15:48:00 -0500
+Message-ID: <benign-233-41835a6f-bb18-4831-86bd-c85e747cf22b@contoso-util.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 09 Mar 2002 11:24:00 -0500
+Received: from relay1 (relay1.example.net [192.0.2.101]) by mx1.example.com; Tue, 08 Mar 2002 05:47:00 -0500
+Return-Path: <legal@contoso-util.test>
+Reply-To: legal@contoso-util.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=contoso-util.test; dkim=pass header.d=contoso-util.test; dmarc=pass header.from=contoso-util.test
+Received-SPF: pass (mx.example.com: domain of legal@contoso-util.test designates 192.0.2.43 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=contoso-util.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: B7DC219
+
+Thanks,
+Colleague

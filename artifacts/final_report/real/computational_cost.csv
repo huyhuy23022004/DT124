@@ -1,0 +1,2 @@
+mode,emails,load_ms,processing_ms,ms_per_email,emails_per_sec,train_ms,inference_ms,peak_heap_mb
+real,3895,622423,617764,158.6044,6.305,11952,502,1327.3008

@@ -1,0 +1,12 @@
+{
+  "trainCount" : 281,
+  "valCount" : 69,
+  "testCount" : 150,
+  "sha256OverlapTrainTest" : 0,
+  "groupOverlapTrainTest" : 0,
+  "yearFeatureIncluded" : false,
+  "sourceCorpusFeatureIncluded" : false,
+  "trainGroups" : 29,
+  "testGroups" : 8,
+  "hashAlgorithm" : "SHA-256"
+}

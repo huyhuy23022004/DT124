@@ -1,0 +1,10 @@
+{
+  "name" : "Proposed v2 (Tuned Hybrid RF + Rule + Typosquatting + NLP)",
+  "source" : "synthetic",
+  "schemaVersion" : "expanded-v1",
+  "features" : [ "kw_phishing_count", "url_count", "subject_len", "received_hops", "from_return_path_mismatch", "from_reply_to_mismatch", "spf_missing", "spf_fail", "dkim_missing", "dkim_fail", "dmarc_missing", "dmarc_fail", "reply_to_free_mail", "url_ip_count", "url_free_hosting_abuse", "url_suspicious_tld", "url_brand_hyphen", "url_max_subdomains", "domain_entropy_max", "html_anchor_mismatch", "att_count", "att_dangerous_ext", "att_double_ext", "att_magic_mismatch", "att_max_entropy", "yara_eval_obfuscation", "yara_base64_blob", "yara_hidden_login_form", "yara_onload_js", "yara_total_hits", "url_brand_typosquat", "url_brand_typosquat_distance", "url_punycode_idn", "gsb_subdomain_blindspot_risk", "nlp_urgency_score", "nlp_threat_score", "nlp_credential_request_score", "nlp_generic_greeting", "nlp_uppercase_ratio", "nlp_exclamation_density", "nlp_html_text_ratio", "spf_risk", "dkim_risk", "dmarc_risk", "received_hops_bucket" ],
+  "featureCount" : 45,
+  "alpha" : 0.4,
+  "seed" : 42,
+  "trainedAt" : "2026-12-06T16:37:08.254547200Z"
+}

@@ -1,0 +1,22 @@
+From: sales@initech-corp.test
+To: employee25@initech-corp.test
+Subject: Weekly trading summary [ref S15E5F1]
+Date: Tue, 04 Mar 2002 22:45:00 -0500
+Message-ID: <benign-65-3d9a954e-4374-46ae-8fef-60ba26f32ee0@initech-corp.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 03 Mar 2002 07:58:00 -0500
+Received: from relay1 (relay1.example.net [192.0.2.101]) by mx1.example.com; Tue, 18 Mar 2002 13:14:00 -0500
+Return-Path: <sales@initech-corp.test>
+Reply-To: sales@initech-corp.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=initech-corp.test; dkim=pass header.d=initech-corp.test; dmarc=pass header.from=initech-corp.test
+Received-SPF: pass (mx.example.com: domain of sales@initech-corp.test designates 192.0.2.25 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=initech-corp.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: B15E5F1
+
+Thanks,
+Colleague

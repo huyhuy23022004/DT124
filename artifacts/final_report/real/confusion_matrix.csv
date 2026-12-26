@@ -1,0 +1,22 @@
+model,seed,tp,tn,fp,fn,specificity,mcc
+Baseline (NaiveBayes),42,1513,1889,84,409,0.9574,0.7569
+Baseline (NaiveBayes),100,1521,1888,85,401,0.9569,0.76
+Baseline (NaiveBayes),2026,1504,1890,83,418,0.9579,0.7534
+Baseline-LR (Logistic),42,1819,1920,53,103,0.9731,0.9202
+Baseline-LR (Logistic),100,1818,1924,49,104,0.9752,0.9218
+Baseline-LR (Logistic),2026,1815,1924,49,107,0.9752,0.9203
+Paper URL-Only (RandomForest),42,1828,1962,11,94,0.9944,0.9469
+Paper URL-Only (RandomForest),100,1830,1959,14,92,0.9929,0.9463
+Paper URL-Only (RandomForest),2026,1828,1956,17,94,0.9914,0.9437
+Proposed v1 (RF + Rule),42,1922,1973,0,0,1.0,1.0
+Proposed v1 (RF + Rule),100,1922,1973,0,0,1.0,1.0
+Proposed v1 (RF + Rule),2026,1922,1973,0,0,1.0,1.0
+Proposed v2 (Tuned Hybrid RF + Rule + Typosquatting + NLP),42,1922,1973,0,0,1.0,1.0
+Proposed v2 (Tuned Hybrid RF + Rule + Typosquatting + NLP),100,1922,1973,0,0,1.0,1.0
+Proposed v2 (Tuned Hybrid RF + Rule + Typosquatting + NLP),2026,1922,1973,0,0,1.0,1.0
+J48 (Expanded Features),42,1922,1973,0,0,1.0,1.0
+J48 (Expanded Features),100,1922,1973,0,0,1.0,1.0
+J48 (Expanded Features),2026,1922,1973,0,0,1.0,1.0
+AdaBoostM1 (Expanded Features),42,1922,1973,0,0,1.0,1.0
+AdaBoostM1 (Expanded Features),100,1922,1973,0,0,1.0,1.0
+AdaBoostM1 (Expanded Features),2026,1922,1973,0,0,1.0,1.0

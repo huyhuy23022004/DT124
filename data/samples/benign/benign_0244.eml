@@ -1,0 +1,22 @@
+From: it@fabrikam-sys.test
+To: employee4@fabrikam-sys.test
+Subject: Weekly trading summary [ref SDFFCB4]
+Date: Tue, 10 Mar 2002 23:32:00 -0500
+Message-ID: <benign-244-6d33403a-4cf1-418f-bb89-956f58a7e38c@fabrikam-sys.test>
+Received: from relay0 (relay0.example.net [192.0.2.100]) by mx0.example.com; Tue, 01 Mar 2002 03:35:00 -0500
+Received: from relay1 (relay1.example.net [192.0.2.101]) by mx1.example.com; Tue, 09 Mar 2002 22:03:00 -0500
+Return-Path: <it@fabrikam-sys.test>
+Reply-To: it@fabrikam-sys.test
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=fabrikam-sys.test; dkim=pass header.d=fabrikam-sys.test; dmarc=pass header.from=fabrikam-sys.test
+Received-SPF: pass (mx.example.com: domain of it@fabrikam-sys.test designates 192.0.2.54 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; d=fabrikam-sys.test; s=sel; h=from:to:subject;
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi,
+
+Please review the attached schedule before Friday. No action needed beyond that.
+Reference: BDFFCB4
+
+Thanks,
+Colleague
